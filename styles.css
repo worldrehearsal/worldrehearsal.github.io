@@ -293,6 +293,22 @@ input:focus-visible,
   margin-top: 28px;
   flex-wrap: wrap;
 }
+.release-link {
+  gap: 8px;
+  padding-inline: 15px;
+}
+.release-link:not([href]) {
+  color: var(--muted);
+  background: #f7f9fd;
+  transform: none;
+}
+.release-link .release-status {
+  opacity: 1;
+  letter-spacing: normal;
+}
+.release-link[href] .release-status {
+  display: none;
+}
 .hero-detail {
   font-size: 13px;
   margin-top: 22px;
